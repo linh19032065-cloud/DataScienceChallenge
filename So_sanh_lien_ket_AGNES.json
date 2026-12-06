@@ -1,0 +1,59 @@
+{
+ "null_kmeans": [
+  0.28589159997529884,
+  0.250346291023868,
+  0.29531479247264397
+ ],
+ "null_ward": [
+  0.21351990291499615,
+  0.1746197821084752,
+  0.2424737625899573
+ ],
+ "bang": [
+  {
+   "ThuatToan": "KMeans",
+   "Silhouette": 0.3572,
+   "DB": 0.9597,
+   "CH": 4009.2129,
+   "NhomNhoNhat": 433,
+   "NhomLonNhat": 1303,
+   "ARI_voi_KMeans": 1.0
+  },
+  {
+   "ThuatToan": "AGNES ward",
+   "Silhouette": 0.3197,
+   "DB": 1.1304,
+   "CH": 3521.7288,
+   "NhomNhoNhat": 471,
+   "NhomLonNhat": 1323,
+   "ARI_voi_KMeans": 0.7099
+  },
+  {
+   "ThuatToan": "AGNES average",
+   "Silhouette": 0.2523,
+   "DB": 0.5479,
+   "CH": 255.1112,
+   "NhomNhoNhat": 1,
+   "NhomLonNhat": 4148,
+   "ARI_voi_KMeans": 0.0376
+  },
+  {
+   "ThuatToan": "AGNES complete",
+   "Silhouette": 0.1652,
+   "DB": 1.4587,
+   "CH": 1805.9025,
+   "NhomNhoNhat": 78,
+   "NhomLonNhat": 1452,
+   "ARI_voi_KMeans": 0.2435
+  },
+  {
+   "ThuatToan": "AGNES single",
+   "Silhouette": 0.276,
+   "DB": 0.4259,
+   "CH": 4.7984,
+   "NhomNhoNhat": 1,
+   "NhomLonNhat": 4334,
+   "ARI_voi_KMeans": 0.0002
+  }
+ ]
+}
